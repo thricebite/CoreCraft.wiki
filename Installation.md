@@ -38,7 +38,7 @@ We do not recommend this, there is lots of manual work which is prone to user er
 
 - Select the instance
 - Click on "Edit"
-- Go to the "Modrinth" tab
+- Go to the "Modrinth"/"Curseforge" tab
 - Update to version
 - Press "Update Pack"
 
