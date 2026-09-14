@@ -1,6 +1,12 @@
 # Installing the Modpack
 
-Here are the following ways to install CoreCraft depending on your launcher. We recommend using Modrinth App or Prism Launcher to install CoreCraft for easier modpack installation and updates.
+Here are the following ways to install CoreCraft depending on your launcher. We recommend using Prism Launcher to install CoreCraft for easier modpack installation and updates.
+
+### Prism Launcher (or MultiMC)
+
+1. Install Prism Launcher: https://prismlauncher.org/
+2. Press "Add Instance"
+3. Go to the "Modrinth"/"Curseforge" tab and search and filter for CoreCraft
 
 ### Modrinth App
 
@@ -8,11 +14,11 @@ Here are the following ways to install CoreCraft depending on your launcher. We 
 2. Go to "Discover Content" tab
 3. Search for CoreCraft and press "Install"
 
-### Prism Launcher (or MultiMC)
+### Curseforge App
 
-1. Install Prism Launcher: https://prismlauncher.org/
-2. Press "Add Instance"
-3. Go to the "Modrinth" tab and search and filter for CoreCraft
+1. Install Curseforge App: https://www.curseforge.com/download/app
+2. Add Minecraft Java game and go to the "Discover" tab
+3. Search for CoreCraft Java and press "Install"
 
 ### Minecraft Launcher
 
@@ -28,10 +34,6 @@ We do not recommend this, there is lots of manual work which is prone to user er
 
 # Updating the Modpack
 
-### Modrinth App
-
-The linked modpack will display an "Update" button
-
 ### Prism Launcher
 
 - Select the instance
@@ -39,6 +41,14 @@ The linked modpack will display an "Update" button
 - Go to the "Modrinth" tab
 - Update to version
 - Press "Update Pack"
+
+### Modrinth App
+
+The linked modpack will display an "Update" button
+
+### Curseforge App
+
+Click on "Change Version", select "Update to latest version", and continue
 
 ### Minecraft Launcher
 
