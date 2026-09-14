@@ -1,10 +1,20 @@
 # Multiplayer
 
-You will need to obtain the server pack if you are hosting a CoreCraft Minecraft server. All clients will also need to install CoreCraft from Modrinth. Some hosting services such as [Modrinth Hosting](https://modrinth.com/hosting) seamlessly integrates modpack installation to the server.
+You will need to obtain the server pack if you are hosting a CoreCraft Minecraft server. All clients will also need to install CoreCraft from the same mod hosting platform.
+
+**Modrinth**
+
+All clients will also need to install CoreCraft from Modrinth. Some hosting services such as [Modrinth Hosting](https://modrinth.com/hosting) seamlessly integrates modpack installation to the server.
 
 We also recommend making a [Modrinth server project](https://modrinth.com/news/article/introducing-server-projects) so clients can automatically download the required content and receive updates from the server.
 
+**Curseforge**
+
+All clients will also need to install CoreCraft from Curseforge. It is recommended to host using [Bisect Hosting](https://www.bisecthosting.com/curseforge?curseforge_project_id=1585914&dl=1).
+
 ### Obtaining the Server Pack
+
+**Modrinth**
 
 You can use [mrpack4server](https://github.com/Patbox/mrpack4server) by Patbox to easily install and load ``.mrpack`` on any Minecraft server hosting. Place ``modpack-info.json`` below with the Java jar file in the directory. It is recommended for ``version_id`` to use the direct version number such as ``2.0``.
 
@@ -17,6 +27,10 @@ You can use [mrpack4server](https://github.com/Patbox/mrpack4server) by Patbox t
   "non_overwritable_paths": []
 }
 ```
+
+**Curseforge**
+
+On the CoreCraft project page, go to "Files", click on the version you want the server pack, click "View Full Page", then scroll down to additional files which should contain the server pack.
 
 ### Setting Up the Server
 
